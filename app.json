@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "SiteCap",
+    "slug": "sitecap",
+    "scheme": "sitecap",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#6E1423"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "android": {
+      "package": "com.sitecap.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#6E1423"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.sitecap.app"
+    },
+    "plugins": ["expo-router"]
+  }
+}
